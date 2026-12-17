@@ -30,5 +30,6 @@ A festive, arcade-style game made with the [Godot Engine](https://godotengine.or
 - Hack Club
 - Advent
 - @safia for the instructions
+- assets I edited from this YouTube [video](https://www.youtube.com/watch?v=9f9t9eiCDAA)
 
 Created as a holiday-themed project for Hack Club's Advent event day 2.

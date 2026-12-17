@@ -13,12 +13,12 @@ motion_mode = 1
 script = ExtResource("1_1kc1q")
 
 [node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=349435444]
-position = Vector2(9.208332, -6.5)
-scale = Vector2(1.361111, 1.3611112)
+position = Vector2(5.9604645e-08, 0)
+scale = Vector2(1.7499999, 1.75)
 texture = ExtResource("2_4msxo")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=238885974]
-position = Vector2(9, -6.5)
+position = Vector2(0, -1)
 shape = SubResource("RectangleShape2D_ulcgi")
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1391884323]

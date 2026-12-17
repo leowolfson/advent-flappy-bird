@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://2x4uha6ua1vs"]
+
+[ext_resource type="Texture2D" uid="uid://c171kn1qa58wx" path="res://flappy_bird_assets/pipe.png" id="1_b3tem"]
+[ext_resource type="Script" uid="uid://cpp1sefova1uf" path="res://scenes/scripts/icicles.gd" id="1_nj241"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b3tem"]
+size = Vector2(64, 400)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nj241"]
+size = Vector2(10, 200)
+
+[node name="Icicles" type="Node2D" unique_id=1167052430]
+script = ExtResource("1_nj241")
+
+[node name="TopIcicle" type="StaticBody2D" parent="." unique_id=1717644120]
+position = Vector2(0, -310)
+
+[node name="Sprite2D" type="Sprite2D" parent="TopIcicle" unique_id=1471013488]
+texture = ExtResource("1_b3tem")
+flip_v = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TopIcicle" unique_id=1796798698]
+shape = SubResource("RectangleShape2D_b3tem")
+
+[node name="BottomIcicle" type="StaticBody2D" parent="." unique_id=759692047]
+position = Vector2(0, -310)
+
+[node name="Sprite2D" type="Sprite2D" parent="BottomIcicle" unique_id=64937960]
+position = Vector2(0, 622)
+texture = ExtResource("1_b3tem")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BottomIcicle" unique_id=243820820]
+position = Vector2(0, 622)
+shape = SubResource("RectangleShape2D_b3tem")
+
+[node name="ScoreZone" type="Area2D" parent="." unique_id=2001117211]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScoreZone" unique_id=939612951]
+shape = SubResource("RectangleShape2D_nj241")
+
+[connection signal="body_entered" from="ScoreZone" to="." method="_on_score_zone_body_entered"]

@@ -6,11 +6,11 @@ A festive, arcade-style game made with the [Godot Engine](https://godotengine.or
 
 | Action | Keyboard | Mouse |
 | --- | --- | --- |
-| Jump / Fly | `Space` | Left-click |
+| Jump / Fly | Space | Left-click |
 
 ## How to Play
 
-1. Press `Space` or left-click to make the character jump.
+1. Press `Space` or `left-click` to make the character jump.
 2. Fly through the openings between the candy-cane pipes.
 3. Avoid touching the pipes or the ground.
 4. Keep going to increase your score and beat your personal best.
